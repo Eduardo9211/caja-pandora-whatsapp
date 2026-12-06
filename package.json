@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Webhook de WhatsApp Business Cloud API para La caja de Pandora. Busca en el inventario y responde precio y disponibilidad.","main":"server.js","name":"caja-pandora-whatsapp","scripts":{"start":"node server.js"},"version":"1.0.0"}
